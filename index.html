@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bryan Bong — Unity Gameplay Programmer. Gameplay systems, UI, multiplayer, and mobile/WebGL development.">
-  <meta property="og:title" content="Bryan Bong — Unity Gameplay Programmer">
-  <meta property="og:description" content="Unity gameplay programmer at Star Splash Game Studio. Contributed gameplay, minigames, and UI on Fun with Chinese 2. Gameplay systems, UI, and multiplayer for mobile and WebGL.">
+  <meta name="description" content="Bryan Bong, Unity and Node.js developer with 3 years of experience. Backend services, APIs, and C# gameplay. Shipped Fun with Chinese 2.">
+  <meta property="og:title" content="Bryan Bong — Node.js and Unity Developer">
+  <meta property="og:description" content="Unity and Node.js developer with 3 years of experience. Backend services, APIs, and C# gameplay. Shipped Fun with Chinese 2 on the App Store and Google Play.">
   <meta property="og:type" content="website">
-  <title>Bryan Bong — Unity Gameplay Programmer</title>
+  <title>Bryan Bong — Node.js and Unity Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -52,18 +52,11 @@
 
   <header class="hero" id="home">
     <div class="container">
-      <span class="hero-badge">Open to full-time · Gameplay Programming</span>
+      <span class="hero-badge">3 years of experience</span>
       <h1 class="hero-name">Bryan Bong</h1>
-      <p class="hero-title">Unity Gameplay Programmer</p>
-      <div class="hero-tags">
-        <span class="tag">C#</span>
-        <span class="tag">Unity</span>
-        <span class="tag">Gameplay Systems</span>
-        <span class="tag">Multiplayer</span>
-        <span class="tag">Mobile &amp; WebGL</span>
-      </div>
+      <p class="hero-title">Node.js and Unity Developer</p>
       <p class="hero-summary">
-        Gameplay programmer at Star Splash Game Studio. I contributed gameplay, minigames, and UI on <a href="https://apps.apple.com/us/app/fun-with-chinese-2/id6496847596" target="_blank" rel="noopener">Fun with Chinese 2</a>.
+        Unity and Node.js developer with 3 years of experience. I developed backend services and APIs for Unity games, and C# gameplay. I use Cursor for small development tasks and for the logic, and I check that logic before implementing it. I shipped a claw machine for an event kiosk with AI integration, using Docker, and shipped <a href="https://apps.apple.com/app/fun-with-chinese-2/id6496847596" target="_blank" rel="noopener">Fun with Chinese 2</a>, a learning RPG for ages 3 to 8, on the App Store and <a href="https://play.google.com/store/apps/details?id=hk.edu.polyu.cbs.cfc.funwithchinese2" target="_blank" rel="noopener">Google Play</a>. I wrote Firebase Cloud Functions for a production POS at Perksense / MyKoodoo, with Firebase Authentication and Firestore.
       </p>
       <div class="hero-links">
         <a href="https://github.com/testr321" class="btn btn-primary" target="_blank" rel="noopener">GitHub</a>
@@ -85,12 +78,38 @@
     <section id="projects" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-label">Portfolio</span>
           <h2>Featured Projects</h2>
-          <p>A Unity restaurant sim with NPC AI, a mobile survival game driven by a timer-pool difficulty loop, and a 72-hour Nokia-styled platformer. Gameplay footage is shown first — playable builds and technical breakdowns are linked from each card.</p>
         </div>
 
         <div class="project-index-list">
+
+          <article class="project-index-card project-card--studio">
+            <div class="project-icon-wrap">
+              <img src="assets/images/fun-with-chinese-2.png" alt="Fun with Chinese 2 app icon" width="512" height="512">
+            </div>
+            <div class="project-index-meta">
+              <span class="project-genre-badge">Learning RPG</span>
+              <h3><a href="https://apps.apple.com/app/fun-with-chinese-2/id6496847596" target="_blank" rel="noopener">Fun with Chinese 2</a></h3>
+              <div class="project-meta-grid">
+                <div class="meta-item"><strong>Work:</strong> Gameplay, UI, APIs</div>
+                <div class="meta-item"><strong>Since:</strong> Jan 2024</div>
+                <div class="meta-item"><strong>Platforms:</strong> App Store, Google Play</div>
+              </div>
+              <p>Contributed gameplay and minigames, including audio storybooks, achievements, and skill-building minigames with progressive difficulty across listening, speaking, and reading. Built the story and achievement UI for phone and tablet. Developed and integrated Node.js REST APIs in the Unity client, tested and fixed bugs with designers, artists, and play testers, and debugged session flow, UI, and device performance on iOS 15+ and Android.</p>
+              <ul class="systems-list">
+                <li>Audio storybooks</li>
+                <li>Achievements</li>
+                <li>Skill minigames</li>
+                <li>REST APIs</li>
+              </ul>
+              <div class="project-card-actions">
+                <div class="project-card-actions-start">
+                  <a href="https://apps.apple.com/app/fun-with-chinese-2/id6496847596" class="btn btn-primary" target="_blank" rel="noopener">App Store</a>
+                  <a href="https://play.google.com/store/apps/details?id=hk.edu.polyu.cbs.cfc.funwithchinese2" class="btn btn-secondary" target="_blank" rel="noopener">Google Play</a>
+                </div>
+              </div>
+            </div>
+          </article>
 
           <article class="project-index-card project-card--perimeter">
             <div class="project-video-wrap">
@@ -109,7 +128,7 @@
                 <div class="meta-item"><strong>Duration:</strong> ~4 months</div>
                 <div class="meta-item"><strong>Engine:</strong> Unity 2022 LTS · WebGL</div>
               </div>
-              <p>3D restaurant simulator with NavMesh NPC queueing, data-driven food orders via Scriptable Objects, pick-up/drop item handling, and order validation against plated items. Shipped as a WebGL demo.</p>
+              <p>Course project, about 4 months in Unity 2022 LTS. Shipped a WebGL demo of a 3D restaurant simulator with NavMesh NPC queues, Scriptable Object food orders, and pick-up and drop checks against plated items.</p>
               <ul class="systems-list">
                 <li>NPC Queue AI</li>
                 <li>Order System</li>
@@ -144,7 +163,7 @@
                 <div class="meta-item"><strong>Duration:</strong> ~2 months</div>
                 <div class="meta-item"><strong>Engine:</strong> Unity 2022 LTS · Mobile</div>
               </div>
-              <p>Mobile survival dodge game. A timer pool grows while you stay clear and drains on hits — that pool drives player size and speed, with edge-spawning light bars and a five-stage tutorial.</p>
+              <p>Course project, about 2 months in Unity 2022 LTS. Shipped a mobile survival dodge game where a timer pool grows while clear and drains on hits, with joystick controls and a five-stage tutorial.</p>
               <ul class="systems-list">
                 <li>Timing Mechanics</li>
                 <li>Timer Pool</li>
@@ -179,12 +198,12 @@
                 <div class="meta-item"><strong>Duration:</strong> 72 hours</div>
                 <div class="meta-item"><strong>Engine:</strong> Godot 4.2 · NokiaJam6</div>
               </div>
-              <p>NokiaJam6 entry with a 4-person team — I owned the gameplay systems. Nokia 3310-styled platformer with gravity fall, breakable platforms, and teleport gates, on an 84×48 LCD screen at 15 FPS.</p>
+              <p>NokiaJam6, 72 hours, 4-person team. Owned the gameplay systems in Godot 4.2 and shipped a WebGL platformer at 15 FPS on an 84×48 screen, with gravity fall, breakable platforms, and teleport gates.</p>
               <ul class="systems-list">
                 <li>Gravity Fall</li>
-                <li>Precision Platforming</li>
-                <li>Breakable Tiles</li>
+                <li>Breakable Platforms</li>
                 <li>Teleport Gates</li>
+                <li>84×48</li>
                 <li>WebGL</li>
               </ul>
               <div class="project-card-actions">
@@ -204,7 +223,6 @@
     <section id="skills" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <span class="section-label">Expertise</span>
           <h2>Technical Skills</h2>
         </div>
         <div class="skills-grid">
@@ -213,40 +231,51 @@
             <ul>
               <li>C#</li>
               <li>JavaScript (Node.js)</li>
-              <li>GDScript</li>
               <li>SQL</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>C++</li>
+              <li>C</li>
+              <li>PHP</li>
             </ul>
           </div>
           <div class="skill-category">
             <h3>Unity</h3>
             <ul>
+              <li>Unity</li>
               <li>Gameplay Systems</li>
               <li>UGUI &amp; UI Toolkit</li>
               <li>Scriptable Objects</li>
-              <li>New Input System</li>
               <li>NavMesh AI</li>
-              <li>Animation</li>
-              <li>WebGL / Mobile builds</li>
+              <li>New Input System</li>
+              <li>WebGL embedding</li>
             </ul>
           </div>
           <div class="skill-category">
-            <h3>Architecture</h3>
+            <h3>Stack</h3>
             <ul>
-              <li>Event-Driven Architecture</li>
-              <li>MVC Pattern</li>
+              <li>REST API Development</li>
               <li>REST API Integration</li>
               <li>Multiplayer (Socket.IO)</li>
               <li>JSON Serialization</li>
               <li>Firebase</li>
+              <li>MVC Pattern</li>
+              <li>Event-Driven Architecture</li>
+              <li>RethinkDB</li>
+              <li>React</li>
+              <li>React Native</li>
+              <li>Docker</li>
             </ul>
           </div>
           <div class="skill-category">
-            <h3>Tools</h3>
+            <h3>Tools and practice</h3>
             <ul>
               <li>Git</li>
-              <li>Godot 4</li>
+              <li>Debugging</li>
+              <li>Agile</li>
               <li>Postman</li>
-              <li>Visual Studio / Rider</li>
+              <li>Prototyping</li>
+              <li>Cursor</li>
             </ul>
           </div>
         </div>
@@ -256,7 +285,6 @@
     <section id="experience" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-label">Professional</span>
           <h2>Experience</h2>
         </div>
         <div class="experience-list">
@@ -264,70 +292,50 @@
             <div class="experience-header">
               <div>
                 <h3>Unity Gameplay Programmer</h3>
-                <p class="experience-company">Star Splash Game Studio SDN BHD</p>
+                <p class="experience-company">Star Splash Game Studio SDN BHD, Bangsar South, Kuala Lumpur</p>
                 <p class="experience-product">
                   Fun with Chinese 2
-                  · <a href="https://apps.apple.com/us/app/fun-with-chinese-2/id6496847596" target="_blank" rel="noopener">App Store</a>
+                  · <a href="https://apps.apple.com/app/fun-with-chinese-2/id6496847596" target="_blank" rel="noopener">App Store</a>
                   · <a href="https://play.google.com/store/apps/details?id=hk.edu.polyu.cbs.cfc.funwithchinese2" target="_blank" rel="noopener">Google Play</a>
                 </p>
               </div>
               <time class="experience-date" datetime="2024-01">January 2024 – Present</time>
             </div>
             <ul class="experience-details">
-              <li>Contributed gameplay and minigames for Fun with Chinese 2, a Unity learning RPG for children aged 3–8 (C-for-Chinese@JC) — audio storybooks, quests, rewards, and skill-building minigame systems with progressive difficulty across listening, speaking, and reading</li>
-              <li>Implemented production UI from designer specs in UGUI and UI Toolkit — story, quest, and reward flows for young children on phone and tablet</li>
-              <li>Debugged session flow, UI, and device performance on iOS 15+ and Android</li>
-              <li>Integrated Unity clients with Node.js REST APIs and Socket.IO multiplayer; profiled WebGL and mobile builds across studio titles</li>
+              <li>Developed backend services and APIs for Unity games by taking designs through the game build, API development, integration, testing, and bug fixes with designers, artists, and play testers.</li>
+              <li>Integrated Node.js REST APIs and Socket.IO multiplayer into Unity clients, and profiled WebGL and mobile builds across studio titles.</li>
+              <li>Shipped a claw machine game for an event kiosk with AI integration, using Docker.</li>
+              <li>Shipped multiple Unity titles. Fun with Chinese 2, a learning RPG for children aged 3 to 8 (C-for-Chinese@JC), is the public release on the App Store and Google Play.</li>
+              <li>Debugged session flow, UI, and device performance for Fun with Chinese 2 on iOS 15+ and Android.</li>
+              <li>Uses Cursor for small development tasks and for the logic. Checks that logic before implementing it, and reviews, tests, and understands the code before it stays in the build.</li>
             </ul>
-            <div class="experience-tech">
-              <span>Unity</span>
-              <span>C#</span>
-              <span>Node.js</span>
-              <span>Socket.IO</span>
-              <span>REST APIs</span>
-              <span>UGUI</span>
-              <span>UI Toolkit</span>
-              <span>Android</span>
-              <span>iOS</span>
-              <span>WebGL</span>
-            </div>
           </article>
 
           <article class="experience-card">
             <div class="experience-header">
               <div>
                 <h3>Software Development Intern</h3>
-                <p class="experience-company">Perksense / MyKoodoo</p>
+                <p class="experience-company">Perksense / MyKoodoo, Petaling Jaya, Selangor</p>
               </div>
               <time class="experience-date" datetime="2023-07">July 2023 – October 2023</time>
             </div>
             <ul class="experience-details">
-              <li>Built Firebase Cloud Functions for backend automation</li>
-              <li>Implemented push notifications with Firebase Cloud Messaging</li>
-              <li>Worked with Firebase Authentication and Firestore</li>
-              <li>Supported mobile backend services and Git-based team workflows</li>
+              <li>Shipped feature and fix work into the production POS client used by merchants on a React Native, Node.js, and Firebase stack.</li>
+              <li>Wrote Firebase Cloud Functions for backend automation on the production POS, with Firebase Authentication, Firestore, and Cloud Messaging push notifications.</li>
             </ul>
-            <div class="experience-tech">
-              <span>Firebase</span>
-              <span>Cloud Functions</span>
-              <span>Cloud Messaging</span>
-              <span>Firestore</span>
-              <span>Authentication</span>
-              <span>Git</span>
-            </div>
           </article>
 
           <article class="experience-card experience-card--education">
             <div class="experience-header">
               <div>
                 <h3>Education</h3>
-                <p class="experience-company">Multimedia University</p>
+                <p class="experience-company">Multimedia University, Cyberjaya</p>
               </div>
               <time class="experience-date" datetime="2018">2018 – 2024</time>
             </div>
             <ul class="experience-details">
-              <li>BSc Computer Science, Game Development (2020–2024) — CGPA 3.44</li>
-              <li>Diploma in Information Technology (2018–2020)</li>
+              <li>Bachelor of Computer Science (Game Development), CGPA 3.44 (2020–2024)</li>
+              <li>Diploma in Information Technology, CGPA 3.40 (2018–2020)</li>
             </ul>
           </article>
         </div>
@@ -338,7 +346,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <span>Bryan Bong — Unity Gameplay Programmer</span>
+      <span>Bryan Bong — Node.js and Unity Developer</span>
       <div class="footer-links">
         <a href="https://github.com/testr321" target="_blank" rel="noopener">GitHub</a>
         <a href="https://testr123.itch.io" target="_blank" rel="noopener">itch.io</a>

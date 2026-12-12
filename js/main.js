@@ -62,6 +62,29 @@
       video.playsInline = true;
       video.loop = true;
 
+      // A stream with no length reports seekable 0-0, so the scrubber snaps back.
+      video.addEventListener('loadedmetadata', function () {
+        const range = video.seekable;
+        if ((range.length && range.end(0) > 0) || video.dataset.seekable) return;
+        const src = video.currentSrc;
+        if (!src || src.indexOf('blob:') === 0) return;
+        video.dataset.seekable = 'pending';
+        fetch(src)
+          .then(function (res) { return res.blob(); })
+          .then(function (blob) {
+            const time = video.currentTime;
+            const paused = video.paused;
+            video.src = URL.createObjectURL(blob);
+            video.addEventListener('loadedmetadata', function () {
+              if (time > 0) video.currentTime = time;
+              if (!paused) video.play().catch(function () {});
+            }, { once: true });
+          })
+          .catch(function () {
+            delete video.dataset.seekable;
+          });
+      });
+
       function showPlaceholder() {
         video.style.display = 'none';
         if (placeholder) placeholder.style.display = 'flex';
@@ -76,6 +99,7 @@
       const maxRetries = 3;
 
       video.addEventListener('error', function () {
+        if (video.dataset.seekable === 'pending') return;
         if (retryCount < maxRetries) {
           retryCount += 1;
           setTimeout(function () {
@@ -114,6 +138,10 @@
             );
           });
         };
+        if (video.dataset.seekable === 'pending') {
+          video.addEventListener('canplay', attempt, { once: true });
+          return;
+        }
         if (video.readyState >= 2) {
           attempt();
         } else {
